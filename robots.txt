@@ -1,0 +1,7 @@
+# 검도 파지법 논문 사이트
+# 사이트맵 위치
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hoya-indigo.github.io/sitemap.xml
